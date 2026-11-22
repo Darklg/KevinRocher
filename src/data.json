@@ -1,7 +1,7 @@
 {
     "name": "Kévin Rocher",
-    "description": "Développeur Front-End Freelance",
-    "long_description": "Développeur Front-End Freelance / WordPress & E-commerce à Paris",
+    "description": "Lead développeur WordPress freelance",
+    "long_description": "Lead développeur WordPress freelance / Sites institutionnels & E-commerce à Paris",
     "prod_url": "https://www.kevin-rocher.fr/",
     "js_assets": [
         "src/js/events.js",
@@ -18,9 +18,94 @@
     ],
     "projects": [
         {
-            "name": "WordPress",
-            "pitch": "💡 Ces projets sont réalisés sur mesure, notamment grâce à <a rel=\"noopener\" target=\"_blank\" href=\"https://github.com/WordPressUtilities\"><strong>mes plugins WordPress</strong></a>. Je réalise pour la plupart une maintenance trimestrielle, avec mise à jour, scan de sécurité et de performances, avec optimisations et améliorations de features.",
+            "name": "Institutionnel",
+            "pitch": "🏛️ J’accompagne agences et annonceurs sur des sites d’envergure : <strong>multisites</strong>, <strong>multilingues</strong>, imports et synchronisations de données, du setup technique jusqu’à la mise en production et au suivi.",
             "list": [
+                {
+                    "name": "Site multisite d’un groupe international d’intégration audiovisuelle",
+                    "type": "nda",
+                    "description": "Développement Full-Stack d’un WordPress multisite multilingue, avec types de contenu sur mesure et recherche avancée, réalisé pour",
+                    "agence": "smartshift",
+                    "ref": 447,
+                    "year": 2026
+                },
+                {
+                    "name": "Site multisite d’un laboratoire pharmaceutique",
+                    "type": "nda",
+                    "description": "Développement Full-Stack d’un WordPress multisite multilingue avec styleguide complet, page master et import CSV de produits liés entre langues, réalisé pour",
+                    "agence": "smartshift",
+                    "ref": 435,
+                    "year": 2025
+                },
+                {
+                    "name": "Réseau multisite d’organismes de formation",
+                    "type": "nda",
+                    "description": "Développement d’un core WordPress multisite alimentant plus de 10 sites, avec synchronisation de flux métiers et import CSV en back-office, réalisé pour",
+                    "agence": "smartshift",
+                    "ref": 425,
+                    "year": 2025
+                },
+                {
+                    "name": "Multisite des marques d’un groupe agroalimentaire",
+                    "type": "nda",
+                    "description": "Core model WordPress multisite décliné sur plus de 7 sites de marques, avec évolutions continues et TMA, réalisé pour",
+                    "agence": "smartshift",
+                    "ref": 406,
+                    "year": 2025
+                },
+                {
+                    "name": "Rapports annuels d’un syndicat public de l’eau",
+                    "type": "nda",
+                    "description": "Intégration et développement WordPress des rapports annuels sur plusieurs années, réalisé pour",
+                    "agence": "commeunarbre",
+                    "ref": 387,
+                    "year": 2024
+                }
+            ]
+        },
+        {
+            "name": "WordPress",
+            "pitch": "💡 Ces projets sont réalisés sur mesure, notamment grâce à <a rel=\"noopener\" target=\"_blank\" href=\"https://github.com/WordPressUtilities\"><strong>mes plugins WordPress</strong></a>. J’assure aujourd’hui la <strong>TMA d’une vingtaine de sites</strong>, dont plusieurs multisites : mises à jour, scans de sécurité et de performances, optimisations et évolutions fonctionnelles.",
+            "list": [
+                {
+                    "name": "Blog d’une parapharmacie en ligne",
+                    "type": "nda",
+                    "description": "Développement d’un blog WordPress multilingue avec reprise des données et remontée de produits du catalogue, réalisé pour",
+                    "agence": "smartshift",
+                    "ref": 420,
+                    "year": 2025
+                },
+                {
+                    "name": "Polyson",
+                    "url": "https://polyson.fr/",
+                    "description": "Intégration et développement d’un WordPress multisite multilingue sur mesure, sur une création de",
+                    "agence": "cecilie",
+                    "ref": 431,
+                    "year": 2025
+                },
+                {
+                    "name": "MangaIssho",
+                    "url": "https://mangaissho.com/",
+                    "description": "Intégration et développement d’un WordPress multilingue, avec actualités filtrées et événements, réalisé pour",
+                    "agence": "kluft",
+                    "ref": 404,
+                    "year": 2025
+                },
+                {
+                    "name": "Site d’un nouveau quartier mixte en Suisse",
+                    "type": "nda",
+                    "description": "Intégration et développement WordPress avec types de contenu sur mesure et actualités par catégorie, réalisé pour",
+                    "agence": "donuts",
+                    "ref": 398,
+                    "year": 2024
+                },
+                {
+                    "name": "Site d’un groupe de restauration multi-marques",
+                    "type": "nda",
+                    "description": "Refonte et développement WordPress avec réalisations et pages produits.",
+                    "ref": 374,
+                    "year": 2024
+                },
                 {
                     "name": "Daily Geek Show",
                     "url": "https://dailygeekshow.com",
@@ -90,7 +175,7 @@
                 {
                     "name": "Kana",
                     "url": "https://www.kana.fr/",
-                    "description": "Développement Full-Stack d'un WordPress avec fort trafic, flux multiples de synchronisation, réalisé pour",
+                    "description": "Développement Full-Stack d'un WordPress avec fort trafic, flux multiples de synchronisation, espace client avancé et référentiel client unique, réalisé pour",
                     "agence": "dsply",
                     "ref": 222,
                     "year": 2022
@@ -138,7 +223,7 @@
                 {
                     "name": "Casio Éducation",
                     "url": "https://www.casio-education.fr/",
-                    "description": "Développement Full-Stack WordPress d'un site vitrine multilingue et catalogue avec formulaires complexes et liaison avec SalesForce, réalisé pour",
+                    "description": "Développement Full-Stack WordPress d'un site vitrine multilingue et catalogue avec formulaires complexes, liaison avec SalesForce et exports automatisés, réalisé pour",
                     "agence": "bienfonde",
                     "ref": 196,
                     "year": 2020
@@ -179,6 +264,13 @@
         {
             "name": "E-Commerce",
             "list": [
+                {
+                    "name": "Marque française de maroquinerie",
+                    "type": "nda",
+                    "description": "Développement Full-Stack au long cours, évolutions et maintenance.",
+                    "ref": 427,
+                    "year": 2025
+                },
                 {
                     "name": "Goudron",
                     "description": "Transition de cet ecommerce vers <strong>Shopify</strong>, avec mise en place de Shopify POS",
@@ -326,21 +418,24 @@
     "big_skills": [
         {
             "name": "Développement WordPress",
-            "description": "Je développe vos besoins spécifiques pour <strong>WordPress</strong> et <strong>WooCommerce</strong>, tels que de la <strong>gestion de flux</strong>, des <strong>interfaçages</strong> avec des API spécifiques ou tout simplement une fonctionnalité qui vous manque."
+            "description": "Je développe vos besoins spécifiques pour <strong>WordPress</strong> et <strong>WooCommerce</strong>, tels que de la <strong>gestion de flux</strong>, des <strong>interfaçages</strong> avec des API spécifiques, des architectures <strong>multisites</strong> et <strong>multilingues</strong>, ou tout simplement une fonctionnalité qui vous manque."
         },
         {
             "name": "Performances <br class=\"hidden-on-full\" />Front-end",
             "description": "Après un audit de votre site, je vous propose les meilleures pistes pour améliorer la <strong>vitesse de chargement</strong> et le <strong>ressenti</strong> de performance pour vos visiteurs.<br />Et je vous aide ensuite à les déployer."
         },
         {
-            "name": "Intégration <br class=\"hidden-on-full\" />Magento 1 & 2",
-            "description": "Je m'occupe du front-end de votre boutique Magento avec un <strong>thème</strong> créé spécifiquement pour votre projet, des <strong>installers</strong> pour votre contenu initial, et je vous aide à trouver la meilleure solution pour votre contenu avancé ( blocs, intégration avec WordPress, etc. )."
+            "name": "E-commerce",
+            "description": "J’interviens sur votre boutique <strong>Magento</strong>, <strong>Shopify</strong>, <strong>Sylius</strong> ou <strong>WooCommerce</strong> : <strong>thème</strong> sur mesure, évolutions fonctionnelles, <strong>interfaçages</strong> avec vos outils (ERP, PIM, CRM) et accompagnement au long cours, jusqu’aux solutions de contenu avancé (blocs, intégration avec WordPress, etc.)."
         }
     ],
     "skills": [
         "Intégration <strong>HTML</strong> / <strong>CSS</strong>",
         "Développement <strong>front-end</strong>",
         "Création de thèmes <strong>WordPress</strong>",
+        "Multisite",
+        "Gestion de projet technique",
+        "TMA",
         "Accessibilité",
         "Responsive",
         "SEO",
@@ -348,7 +443,6 @@
         "WooCommerce",
         "Shopify",
         "JavaScript",
-        "AJAX",
         "Joe Dassin",
         "PHP",
         "MySQL",
@@ -415,6 +509,36 @@
             "name": "Maestrooo",
             "id": "maestrooo",
             "url": "http://www.maestrooo.com"
+        },
+        "smartshift": {
+            "logo": 0,
+            "name": "Smartshift",
+            "id": "smartshift",
+            "url": "https://smartshift.fr/"
+        },
+        "donuts": {
+            "logo": 0,
+            "name": "donuts communication",
+            "id": "donuts",
+            "url": "https://donuts-communication.ch/"
+        },
+        "commeunarbre": {
+            "logo": 0,
+            "name": "Comme un Arbre!",
+            "id": "commeunarbre",
+            "url": "https://www.commeunarbre.fr/"
+        },
+        "kluft": {
+            "logo": 0,
+            "name": "Kluft",
+            "id": "kluft",
+            "url": "https://kluft.fr/"
+        },
+        "cecilie": {
+            "logo": 0,
+            "name": "Cécilie",
+            "id": "cecilie",
+            "url": "http://cecillie.fr/"
         }
     },
     "availabilityLabel": "Disponibilités",
