@@ -85,7 +85,7 @@
                 },
                 {
                     "name": "MangaIssho",
-                    "url": "https://mangaissho.com/",
+                    "url": "https://mangaissho.com/fr/",
                     "description": "Intégration et développement d’un WordPress multilingue, avec actualités filtrées et événements, réalisé pour",
                     "agence": "kluft",
                     "ref": 404,
@@ -538,7 +538,7 @@
             "logo": 0,
             "name": "Cécilie",
             "id": "cecilie",
-            "url": "http://cecillie.fr/"
+            "url": "https://www.cecillie.fr/"
         }
     },
     "availabilityLabel": "Disponibilités",
