@@ -1,11 +1,11 @@
 @font-face {
 	font-family: "icons";
-	src: url('../../assets/fonts/icons/icons.eot?1717425442');
-	src: url('../../assets/fonts/icons/icons.eot?1717425442#iefix') format('eot'),
-		url('../../assets/fonts/icons/icons.woff2?1717425442') format('woff2'),
-		url('../../assets/fonts/icons/icons.woff?1717425442') format('woff'),
-		url('../../assets/fonts/icons/icons.ttf?1717425442') format('truetype'),
-		url('../../assets/fonts/icons/icons.svg?1717425442#icons') format('svg');
+	src: url('../../assets/fonts/icons/icons.eot?1796034811');
+	src: url('../../assets/fonts/icons/icons.eot?1796034811#iefix') format('eot'),
+		url('../../assets/fonts/icons/icons.woff2?1796034811') format('woff2'),
+		url('../../assets/fonts/icons/icons.woff?1796034811') format('woff'),
+		url('../../assets/fonts/icons/icons.ttf?1796034811') format('truetype'),
+		url('../../assets/fonts/icons/icons.svg?1796034811#icons') format('svg');
 }
 
 .icon:before {
@@ -61,10 +61,6 @@
 	content: "\E00A";
 }
 
-.icon_twitter:before {
-	content: "\E00B";
-}
-
 .icon_wordpress:before {
-	content: "\E00C";
+	content: "\E00B";
 }
