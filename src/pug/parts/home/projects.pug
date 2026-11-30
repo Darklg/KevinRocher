@@ -10,6 +10,7 @@
                 <p>!{projects.pitch}</p>
             <ol class="projects-list" data-usechildren="1" data-delay="200">
             each project in projects.list
+                - var agence = project.agence && locals.site_data.clients[project.agence]
                 li.
                     <h4!{project.type ? ' class="'+project.type+'"' : ''}>
                         <a href="!{project.url ? project.url : '#contact'}"!{project.url ? ' rel="noopener" target="_blank"' : ''}>!{project.name}</a>
@@ -18,7 +19,7 @@
                     <p>
                         !{project.type ? '<span>['+project.type.toUpperCase()+']</span>' : ''}
                         !{project.description}
-                        !{project.agence ? '<a rel=\"noopener\" target=\"_blank\" href=\"'+locals.site_data.clients[project.agence].url+'\">'+locals.site_data.clients[project.agence].name+'</a>.' : ''}
+                        !{agence ? (agence.url ? '<a rel=\"noopener\" target=\"_blank\" href=\"'+agence.url+'\">'+agence.name+'</a>' : agence.name)+'.' : ''}
                     </p>
 
             </ol>
